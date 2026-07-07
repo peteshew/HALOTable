@@ -1,4 +1,4 @@
-### HALOTable
+# HALOTable
 Scrollable table with fixed headers and columns
 ## Origins
 The HALO scrollable table class had it's origins in the need to display a league table
@@ -67,14 +67,14 @@ Enable horizontal scrolling
 Enable vertical scrolling
 ## Methods to add data to the table
 ### Cell data format
-The cell data provided may be either a simple text string or an assotiave array which **must** conatin a "text" 
-entry withthe text to be added. 
+The cell data provided may be either a simple text string or an associattive array which **must** contain a "text" 
+entry with the text to be added. 
 Other entries are:
-	* tooltip - text string to be poped up when the cell is hovered. It can be multi line by including <br>
-	* style - css information specific to the cell, e.g. "color:green;"
-	* link - the URL of another web page. This may be prepended by the base URL, see above 
-	* target - qualifies a link with the destination, e.g. a new tab in the browser.
-	* colspan - allws a cell to be defined to span the following cell(s)	
+- tooltip - text string to be poped up when the cell is hovered. It can be multi line by including <br>
+  style - css information specific to the cell, e.g. "color:green;"
+  link - the URL of another web page. This may be prepended by the base URL, see above 
+  target - qualifies a link with the destination, e.g. a new tab in the browser.
+  colspan - allws a cell to be defined to span the following cell(s)	
 ### addHeaderCell(celldata, lastinrow=0)
 Add a single cell to the table header. The cell may be marked as the end of the row,	
 ### addHeaderRow($array)

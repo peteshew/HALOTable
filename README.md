@@ -71,11 +71,11 @@ The cell data provided may be either a simple text string or an associattive arr
 entry with the text to be added. 
 Other entries are:
 
-+ tooltip - text string to be poped up when the cell is hovered. It can be multi line by including <br>
++ tooltip - text string to be popped up when the cell is hovered. It can be multi line by including &lt;br&gt;
 + style - css information specific to the cell, e.g. "color:green;"
 + link - the URL of another web page. This may be prepended by the base URL, see above 
-+ target - qualifies a link with the destination, e.g. a new tab in the browser.
-+ colspan - allws a cell to be defined to span the following cell(s)
++ target - qualifies a link with the destination, e.g. '_blank' for a new tab in the browser.
++ colspan - allows a cell to be defined to span the following cell(s)
   
 ### addHeaderCell(celldata, lastinrow=0)
 Add a single cell to the table header. The cell may be marked as the end of the row,	
@@ -91,5 +91,4 @@ Add a complete body  row by passing an array of cell data.
 Add the entire body rows by passing an array of arrays of cell data. 
 ### endRow()
 Mark the previous added cell as the and of a row.
-    
     

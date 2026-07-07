@@ -70,11 +70,13 @@ Enable vertical scrolling
 The cell data provided may be either a simple text string or an associattive array which **must** contain a "text" 
 entry with the text to be added. 
 Other entries are:
-- tooltip - text string to be poped up when the cell is hovered. It can be multi line by including <br>
+
++ tooltip - text string to be poped up when the cell is hovered. It can be multi line by including <br>
   style - css information specific to the cell, e.g. "color:green;"
   link - the URL of another web page. This may be prepended by the base URL, see above 
   target - qualifies a link with the destination, e.g. a new tab in the browser.
-  colspan - allws a cell to be defined to span the following cell(s)	
+  colspan - allws a cell to be defined to span the following cell(s)
+  
 ### addHeaderCell(celldata, lastinrow=0)
 Add a single cell to the table header. The cell may be marked as the end of the row,	
 ### addHeaderRow($array)

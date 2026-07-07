@@ -67,14 +67,14 @@ Enable horizontal scrolling
 Enable vertical scrolling
 ## Methods to add data to the table
 ### Cell data format
-The cell data provided may be either a simple text string or an associattive array which **must** contain a "text" 
+The cell data provided may be either a simple text string or an associative array which **must** contain a "text" 
 entry with the text to be added. 
 Other entries are:
 
-+ tooltip - text string to be popped up when the cell is hovered. It can be multi line by including &lt;br&gt;
++ tooltip - text string to be popped up when the cell is hovered. It can be multi line by including ```<br```
 + style - css information specific to the cell, e.g. "color:green;"
 + link - the URL of another web page. This may be prepended by the base URL, see above 
-+ target - qualifies a link with the destination, e.g. '_blank' for a new tab in the browser.
++ target - qualifies a link with the destination, e.g. ```'_blank'``` for a new tab in the browser.
 + colspan - allows a cell to be defined to span the following cell(s)
   
 ### addHeaderCell(celldata, lastinrow=0)
